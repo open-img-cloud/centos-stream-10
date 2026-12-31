@@ -22,8 +22,8 @@
 
 CentOS Stream 10 cloud image (qcow2) for **OpenStack** and **Proxmox**: the official CentOS
 GenericCloud compose, verified, made ready for both clouds with the same rules as every
-[openimages.cloud](https://openimages.cloud) image, signed with Sigstore cosign and boot-tested
-on a real OpenStack before it is published. Like RHEL 10, it needs an **x86-64-v3** CPU
+[openimages.cloud](https://openimages.cloud) image, signed with Sigstore cosign and boot-tested on a
+real OpenStack before it becomes the `latest/` version. Like RHEL 10, it needs an **x86-64-v3** CPU
 (Haswell or newer) exposed by the hypervisor CPU model.
 
 ## At a glance
